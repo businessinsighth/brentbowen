@@ -1,0 +1,1 @@
+document.getElementById('mb').onclick=function(){document.getElementById('nv').classList.toggle('open')};
